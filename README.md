@@ -1,231 +1,138 @@
 <div align="center">
 
-<img src="docs/banner.jpg" alt="Hess — personal AI assistant for Windows" width="100%">
+<img src="docs/banner.webp" alt="Hess: gets real work done on your PC, and asks before anything critical" width="100%">
 
-<br>
+**English** · [Türkçe](README.tr.md)
 
-![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Tests](https://img.shields.io/badge/1900%2B_tests-2EA043?style=for-the-badge)
-![Source](https://img.shields.io/badge/source-private-555555?style=for-the-badge)
-
-**[Highlights](#-highlights)** · **[How it works](#-how-it-works)** · **[Gallery](#-gallery)** ·
-**[Tech](#-tech)** · **[Türkçe](#-türkçe)**
+[Asterion](#asterion-the-ai-team) · [What it does](#what-it-does) · [Safety](#safety) · [Phone](#phone) · [Workshop](#electronics-workshop) · [How it works](#how-it-works) · [Tech](#tech)
 
 </div>
+
+Hess is a personal assistant for Windows that I have been designing and building for my own daily use since June 2026. You type, say "Hess", or write from your phone. It picks from 171 tools (files, shell, git, documents, browser, Windows apps, calendar, hardware) and does the job. Anything critical waits for your approval.
 
 > [!NOTE]
-> **This is a showcase repository.** Hess is a private project and its source code is not published.
-> Everything here describes what it does and how it is built. All screens come from the app's demo mode with
-> made-up data.
+> This is a showcase. Hess is a private project and its source code is not published. The screens come from the real interface, in Turkish, filled with made-up data.
 
-<br>
+<p align="center"><img src="docs/chat.webp" alt="Hess researching a topic: it writes a plan, works through it and reports back" width="78%"></p>
 
-## 🎬 Watch the tour
+<sub>Ask for research and Hess writes a plan, ticks it off as it works, and reports with sources.</sub>
 
-<div align="center">
-<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Watch the 80-second tour of Hess" width="88%"></a>
-<br><sub>80 seconds · research with a live plan, approval cards, the electronics workshop, modules, maintenance and evolution</sub>
-</div>
+## Asterion, the AI team
 
-<br>
+Hess has a second screen for bigger jobs. Connect the AIs you already use, and each one becomes a member with its own name and shape, floating in the real Milky Way. The first one you connect is the leader.
 
-## 👋 Meet Hess
+<img src="docs/asterion.webp" alt="Three team members working on a project, with light running along the links between them" width="100%">
 
-Hess is a desktop assistant I designed and built for my own daily use, starting in June 2026. You talk to it by
-typing, by saying **"Hess"**, or from your phone. It understands the request, picks from **167 tools** (files,
-shell, git, documents, browser, Windows apps, calendar, hardware…) and gets the job done, while every critical
-step waits for your approval.
+<sub>Light runs along a link when two members talk. You can drag them anywhere.</sub>
 
-It is **local-first**: a local model handles everyday work for free and nothing leaves the computer. Claude
-steps in when a task needs more reasoning, and personal data is never sent without asking.
+**Agree on "done" first.** Pick a project folder and describe the job. The leader reads the code, then shows you a short list of what has to be true at the end. You edit it, approve it, and only then does the work start.
 
-<div align="center">
-<img src="docs/chat.gif" alt="Asking Hess to research a topic: it plans, works through the steps and reports" width="88%">
-<br><sub>Ask → Hess writes a plan, works through it live, and reports back.</sub>
-</div>
+<img src="docs/screens/team-criteria.webp" alt="The leader's list of done criteria, waiting for approval" width="100%">
 
-<br>
+**Work in parallel.** The leader splits the job on a shared board. Each member works in its own copy, takes the next open piece when it is free, and the copies are merged at the end. Risky pieces are read by another member.
 
-## ✨ Highlights
+<img src="docs/screens/team-board.webp" alt="Task board with finished, running and waiting pieces" width="100%">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Check, then hand over.** A member who didn't write the code tries every item on your list. You get the result, the changed files, and buttons to send it to GitHub as a pull request or to undo the whole job.
 
-### 🧠 Brain and safety
-- **Hybrid brain:** local LLM (Ollama) + Anthropic Claude. Claude turns start on a fast model and escalate to a
-  stronger one only for hard work.
-- **Approval cards** for anything critical: deleting, commands, file edits (colored diff + undo), commits, mail,
-  clicking in other apps. No answer in 3 minutes means *no*.
-- **Prompt-injection defence:** web pages, files, screen text and clipboard are data, never instructions.
-  Secrets are masked before the model sees them.
-- **Protected areas**, an **emergency stop** hotkey, an **audit log**, and a read-only **plan mode**.
+<img src="docs/screens/team-result.webp" alt="Finished job: four criteria passed, four files changed" width="100%">
 
-</td>
-<td width="50%" valign="top">
-<img src="docs/screens/onay_karti.png" alt="Approval card" width="100%">
-<sub>Critical actions are shown in plain language with a preview, then wait for approval.</sub>
-</td>
-</tr>
+- Members can be Claude, ChatGPT, Gemini, Grok, DeepSeek, any OpenAI-compatible service, or a local Ollama model. Today Claude and ChatGPT members can work in a project; the others join the conversation.
+- Commands are asked one by one, or you turn on automatic mode. Publishing, installing, deleting your existing files and reaching outside the folder are always asked.
+- If a usage limit cuts a job short, it continues from where it stopped.
 
-<tr>
-<td width="50%" valign="top" align="center">
-<img src="docs/orb.gif" alt="Hess orb" width="78%">
-</td>
-<td width="50%" valign="top">
+## What it does
 
-### 🎙️ Voice
-- **Wake word "Hess"**, recognised locally on the GPU (Whisper); audio never leaves the computer.
-- **Conversation mode:** say "Hess" once, then just talk. It hears when you stop, answers, and keeps listening
-  until you say *that's all*.
-- **Its own character voice**, generated locally (XTTS-v2), with barge-in on headphones.
-- **Push-to-talk dictation** that types into any program.
+<img src="docs/forms.webp" alt="The four forms of Hess: Great Sage, Raphael, Ciel and Kara Seraf" width="100%">
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🔧 Electronics workshop
-- Reads **KiCad** and **Proteus** projects: bill of materials vs. home inventory, shopping list, build plan.
-- **Design review in plain Turkish:** KiCad ERC/DRC plus its own rules (decoupling distance, MOSFET gates,
-  USB-C CC resistors, I²C address clashes, IPC-2221 track current…).
-- **ngspice simulation:** DC, AC frequency response, step and PWM response.
-- **JLCPCB production package**, project report, Arduino code skeleton, wiring checklist.
-- **"Work together" mode:** a floating window next to KiCad that re-checks the design on every save and only
-  speaks up about what is new or fixed.
-
-</td>
-<td width="50%" valign="top">
-<img src="docs/screens/atolye_sema_buyuk.png" alt="Schematic review with findings" width="100%">
-<sub>Findings are pinned on the schematic; click one to jump to the part in KiCad.</sub>
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top" align="center">
-<img src="docs/screens/birlikte_calis.png" alt="Work together window" width="62%">
-</td>
-<td width="50%" valign="top">
-
-### 📱 Phone and hardware
-- **Phone app** (PWA over the home network or Tailscale): chat, approve actions, see the screen live and
-  control it by touch.
-- **Wake-on-LAN board** (ESP8266): turn the PC on from the phone, shut it down with a countdown.
-- **Presence sensor:** a 24 GHz mmWave radar on an Arduino Uno over USB tells Hess whether you are at the desk.
-- Arduino compile, upload and serial tools.
-
-### 🗂️ And the everyday parts
-Maintenance (disk cleanup, suspicious processes, startup apps, Defender), reminders, calendar, notes to PDF,
-calorie and activity tracking, Spotify control, a module store, and an orb that evolves as you use it.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🧭 How it works
-
-```mermaid
-flowchart LR
-    U([You]) -->|text · voice · phone| UI[Desktop app<br/>floating orb · phone app]
-    UI --> B{{Brain<br/>local LLM · Claude}}
-    B -->|tool calls| T[167 tools]
-    T --> G{Guard<br/>approval · leak filter<br/>protected areas}
-    G -->|approval card| U
-    G -->|allowed| W[Windows · files · apps<br/>browser · git]
-    G --> H[Arduino · KiCad<br/>sensors]
-    S[Watchers<br/>reminders · health checks<br/>CAD saves · coding agents] -->|notifications| UI
-```
-
-1. A request arrives from the desktop window, the floating orb, the phone, or the wake word.
-2. Short, frequent commands run locally without touching a model; everything else goes to the brain.
-3. Every tool call passes the guard: critical steps become an approval card, outside content stays data.
-4. Watchers run on their own: reminders, morning briefing, disk/memory/Defender alerts, design checks.
-
-<br>
-
-## 🖼️ Gallery
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="docs/screens/ana_buyuk_bilge.png" width="100%"><br><sub>Form I · Great Sage</sub> | <img src="docs/screens/ana_raphael.png" width="100%"><br><sub>Form II · Raphael</sub> | <img src="docs/screens/ana_ciel.png" width="100%"><br><sub>Form III · Ciel</sub> |
-| <img src="docs/screens/sohbet_arastirma.png" width="100%"><br><sub>Research with a live plan</sub> | <img src="docs/screens/secim_karti.png" width="100%"><br><sub>Decisions as clickable choices</sub> | <img src="docs/screens/atolye_3b.png" width="100%"><br><sub>Electronics workshop</sub> |
-| <img src="docs/screens/atolye_sim.png" width="100%"><br><sub>ngspice simulation</sub> | <img src="docs/screens/magaza.png" width="100%"><br><sub>Module store</sub> | <img src="docs/screens/bakim.png" width="100%"><br><sub>Computer maintenance</sub> |
-| <img src="docs/screens/evrim.png" width="100%"><br><sub>Evolution: forms and achievements</sub> | <img src="docs/screens/kalori.png" width="100%"><br><sub>Calorie tracking</sub> | <img src="docs/screens/takvim.png" width="100%"><br><sub>Calendar</sub> |
-
-<br>
-
-## 📊 By the numbers
-
-<div align="center">
-
-| 🐍 Python | 🎨 Front end | 🧰 Tools | ✅ Tests | 📝 Commits |
-|:---:|:---:|:---:|:---:|:---:|
-| **~54k** lines | **~16k** lines | **167** | **1,900+** | **330+** since Jun 2026 |
-
-</div>
-
-<br>
-
-## 🛠️ Tech
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Anthropic](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Whisper](https://img.shields.io/badge/faster--whisper-412991?style=flat-square)
-![XTTS](https://img.shields.io/badge/XTTS--v2-6E56CF?style=flat-square)
-![WebView2](https://img.shields.io/badge/pywebview_·_WebView2-0078D6?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![ngspice](https://img.shields.io/badge/ngspice-555555?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Espressif](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-
-</div>
-
-<br>
-
-## 🔒 Privacy
-
-Personal data, keys and passwords live outside the code, on the computer only (secrets in Windows Credential
-Manager). The local model sends nothing out. When Claude is used, reading files, mail, screen or clipboard is
-asked for each time. External services are off by default.
-
-## 📄 License
-
-All rights reserved. This repository contains documentation and images only, no source code. See
-[LICENSE](LICENSE). Interested in a demo or the details? Reach me on LinkedIn.
-
-<br>
-
----
-
-## 🇹🇷 Türkçe
-
-**Hess, Windows için Türkçe konuşan kişisel yapay zekâ asistanı.** Haziran 2026'dan beri kendi günlük
-kullanımım için tasarlayıp geliştiriyorum. Yazarak, **"Hess"** diye seslenerek ya da telefondan konuşulur; 167
-araçla gerçek iş yapar ve kritik her adımda önce onay ister.
-
-> **Bu bir vitrin deposudur.** Kaynak kod gizlidir ve burada yayımlanmaz. Görüntüler uygulamanın demo
-> modundan, uydurma verilerle alındı.
+<sub>The orb evolves as you use Hess. Kara Seraf is the dark one, and it feeds on Hess's own mistakes.</sub>
 
 | | |
 |---|---|
-| 🧠 **Beyin ve güvenlik** | Yerel model + Claude (zor işte güçlü modele geçen hibrit yapı), onay kartları, dış içerikteki talimatlara uymama, anahtar maskeleme, korunan klasörler, acil durdurma, denetim günlüğü, plan modu |
-| 🎙️ **Ses** | Yerel "Hess" uyandırma, bir kez seslenip doğal konuşulan sohbet modu, yerelde üretilen karakter sesi, söz kesme, her programa yazan dikte |
-| 🔧 **Elektronik atölyesi** | KiCad/Proteus projeleri, malzeme ve envanter, Türkçe tasarım denetimi, ngspice simülasyonu, JLCPCB üretim paketi, "Birlikte çalış" penceresi |
-| 📱 **Telefon ve donanım** | Telefon uygulaması (onay, canlı ekran, dokunarak kontrol), Wake-on-LAN kartı (ESP8266), Arduino Uno'da mmWave varlık sensörü |
-| 🗂️ **Günlük işler** | Bakım, hatırlatıcı, takvim, notlar, kalori/aktivite, Spotify, modül mağazası, kullanıldıkça form değiştiren küre |
+| **Files and code** | Reads PDF, Word, Excel and images, searches projects, edits with a colored diff and undo, runs tests, commits |
+| **Documents** | Word, Excel and PDF, including proper math; converts between formats and checks the output |
+| **Computer care** | Disk cleanup, suspicious processes, startup programs, Defender; warns you once when something is wrong |
+| **Calendar and reminders** | Day, week and month views with drag and drop, morning briefing, scheduled tasks |
+| **Voice** | Wakes up to "Hess" on the local GPU, dictates into any program, speaks with its own locally generated voice |
+| **Quick bar** | `Ctrl+Alt+H` asks a question from anywhere, without opening the window |
+| **Health and study** | Calories, macros, water and sport; handwritten notes to PDF |
+| **Modules** | A small store inside the app. Switch off what you don't need and its tools disappear from the model too |
 
-Tüm hakları saklıdır; bu depoda kaynak kod yoktur. Demo ya da ayrıntı için LinkedIn'den ulaşabilirsin.
+<table>
+<tr>
+<td width="50%"><img src="docs/screens/calendar.webp" alt="Week view of the calendar"></td>
+<td width="50%"><img src="docs/screens/maintenance.webp" alt="Computer maintenance panel next to the orb"></td>
+</tr>
+<tr>
+<td align="center"><sub>Drag an event to move it, pull its edge to change its length</sub></td>
+<td align="center"><sub>Windows open out of the orb, each on its own link</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screens/health.webp" alt="Health page with calories, macros and water"></td>
+<td width="50%"><img src="docs/screens/evolution.webp" alt="Evolution page with forms and daily seals"></td>
+</tr>
+<tr>
+<td align="center"><sub>Calories, macros and water for the day</sub></td>
+<td align="center"><sub>Forms, daily seals and achievements</sub></td>
+</tr>
+</table>
+
+## Safety
+
+The rule is simple: nothing critical happens without a yes, and no answer means no.
+
+<p align="center"><img src="docs/screens/approval.webp" alt="Approval card: Hess wants to move a file to the recycle bin" width="78%"></p>
+
+- **Approval cards** say in plain words what is about to happen, with a preview. They also arrive on the phone.
+- **Outside text is data.** Instructions hidden in web pages, files, mail or the screen are not followed, and secrets are masked before a model sees them.
+- **Protected places** such as Windows, SSH keys and Hess's own code can't be written, even with approval.
+- **Emergency stop** (`Ctrl+Alt+F12`) cuts everything and locks Hess to chat only.
+- **Plan mode** reads first and shows a numbered plan before changing anything.
+
+## Phone
+
+<img src="docs/phone.webp" alt="Live screen, approval card and calendar on the phone" width="100%">
+
+The phone app works over home Wi-Fi or Tailscale. It shows the PC's screen live as H.264 video and lets you control it by touch, answers approval cards, and carries the same calendar. The PC can be woken from the phone through a small ESP8266 board. Nothing is open to the public internet.
+
+## Electronics workshop
+
+<img src="docs/screens/workshop.webp" alt="Electronics workshop with a 3D board and design findings" width="100%">
+
+Hess reads KiCad and Proteus projects, compares the parts list with what is in the drawer, and reviews the design in plain Turkish: reversed capacitors, missing decoupling, floating gates, tracks too thin for their current. It simulates with ngspice, prepares the JLCPCB production package, and can sit next to KiCad and re-check the board on every save.
+
+## How it works
+
+```mermaid
+flowchart LR
+    U([You]) -->|text, voice, phone| UI[Desktop · quick bar<br/>phone app]
+    UI --> B{{Brain<br/>Claude · local model}}
+    UI --> A{{Asterion<br/>AI team}}
+    B -->|tool calls| G{Guard<br/>approval · leak filter<br/>protected places}
+    A -->|commands| G
+    G -->|approval card| U
+    G -->|allowed| W[Files · apps · browser<br/>git · hardware]
+    S[Watchers<br/>reminders · health checks<br/>design checks] -->|notifications| UI
+```
+
+Short, frequent commands run without touching a model at all. Other requests start on a fast Claude model and move to a stronger one only when the work is hard. The **Local** button keeps a message entirely on the computer.
+
+## Privacy
+
+Personal data stays on the computer, and keys live in the Windows Credential Manager. When Claude is used, Hess asks before it reads files, mail, the screen or the clipboard. Wake word audio never leaves the PC, and the headset's microphone is released when the headset is off. External services are off by default.
+
+## By the numbers
+
+| Tools | Automated checks | Python | Front end | Commits |
+|:---:|:---:|:---:|:---:|:---:|
+| **171** | **2,600+** | **~68k** lines, 17k of them tests | **~20k** lines | **410+** since June 2026 |
+
+## Tech
+
+Python 3.12 · pywebview and WebView2 · plain JavaScript, WebGL and Canvas · Claude API · Ollama · faster-whisper · XTTS-v2 · SQLite · Playwright · FFmpeg · KiCad · ngspice · Arduino and ESP8266 · Tailscale
+
+An older [80-second tour](https://kadircandogan2034-ux.github.io/Hess/) shows Hess before Asterion and the new phone app.
+
+## License
+
+All rights reserved. This repository holds text and images only; see [LICENSE](LICENSE). For a demo or details, reach me on LinkedIn.
