@@ -13,6 +13,10 @@ Hess is a personal assistant for Windows that I have been designing and building
 > [!NOTE]
 > This is a showcase. Hess is a private project and its source code is not published. The screens come from the real interface, in Turkish, filled with made-up data.
 
+<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Watch the one-minute film about Hess" width="100%"></a>
+
+<sub>Watch the film. One minute, with sound.</sub>
+
 <p align="center"><img src="docs/chat.webp" alt="Hess researching a topic: it writes a plan, works through it and reports back" width="78%"></p>
 
 <sub>Ask for research and Hess writes a plan, ticks it off as it works, and reports with sources.</sub>
@@ -130,8 +134,6 @@ Personal data stays on the computer, and keys live in the Windows Credential Man
 ## Tech
 
 Python 3.12 · pywebview and WebView2 · plain JavaScript, WebGL and Canvas · Claude API · Ollama · faster-whisper · XTTS-v2 · SQLite · Playwright · FFmpeg · KiCad · ngspice · Arduino and ESP8266 · Tailscale
-
-An older [80-second tour](https://kadircandogan2034-ux.github.io/Hess/) shows Hess before Asterion and the new phone app.
 
 ## License
 

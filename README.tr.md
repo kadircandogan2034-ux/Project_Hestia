@@ -13,6 +13,10 @@ Hess, Haziran 2026'dan beri kendi günlük kullanımım için tasarlayıp geliş
 > [!NOTE]
 > Burası bir vitrin. Hess özel bir proje, kaynak kodu yayımlanmıyor. Görüntüler gerçek arayüzden, uydurma verilerle alındı.
 
+<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Hess'in bir dakikalık filmini izle" width="100%"></a>
+
+<sub>Filmi izle. Bir dakika, sesli.</sub>
+
 <p align="center"><img src="docs/chat.webp" alt="Hess bir konuyu araştırıyor: plan yazıyor, adım adım ilerliyor ve raporluyor" width="78%"></p>
 
 <sub>Araştırma istediğinde Hess plan yazar, ilerledikçe işaretler, sonunda kaynaklarıyla anlatır.</sub>
@@ -130,8 +134,6 @@ Kişisel veri bilgisayarda kalır, anahtarlar Windows Kimlik Bilgisi Kasası'nda
 ## Teknik
 
 Python 3.12 · pywebview ve WebView2 · sade JavaScript, WebGL ve Canvas · Claude API · Ollama · faster-whisper · XTTS-v2 · SQLite · Playwright · FFmpeg · KiCad · ngspice · Arduino ve ESP8266 · Tailscale
-
-Eski [80 saniyelik tur](https://kadircandogan2034-ux.github.io/Hess/), Hess'in Asterion ve yeni telefon uygulamasından önceki hâlini gösterir.
 
 ## Lisans
 
