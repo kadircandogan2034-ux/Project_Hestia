@@ -47,9 +47,9 @@ Hess has a second screen for bigger jobs. Connect the AIs you already use, and e
 
 ## What it does
 
-<img src="docs/forms.webp" alt="The four forms of Hess: Great Sage, Raphael, Ciel and Kara Seraf" width="100%">
+<img src="docs/forms.webp" alt="The four forms of Hess: Great Sage, Raphael, Ciel and Dark Seraph" width="100%">
 
-<sub>The orb evolves as you use Hess. Kara Seraf is the dark one, and it feeds on Hess's own mistakes.</sub>
+<sub>The orb evolves as you use Hess. Dark Seraph is a separate line, and it feeds on Hess's own mistakes.</sub>
 
 | | |
 |---|---|
