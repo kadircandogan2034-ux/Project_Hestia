@@ -15,7 +15,7 @@ Hess, Haziran 2026'dan beri kendi günlük kullanımım için tasarlayıp geliş
 
 <a href="https://kadircandogan2034-ux.github.io/Project_Hestia/"><img src="docs/video-thumb.jpg" alt="Hess'in bir dakikalık filmini izle" width="100%"></a>
 
-<sub>Filmi izle. Bir dakika, sesli.</sub>
+<sub>Filmi izle. Bir dakika, sesli, İngilizce.</sub>
 
 <p align="center"><img src="docs/chat.webp" alt="Hess bir konuyu araştırıyor: plan yazıyor, adım adım ilerliyor ve raporluyor" width="78%"></p>
 

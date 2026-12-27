@@ -11,13 +11,13 @@
 Hess is a personal assistant for Windows that I have been designing and building for my own daily use since June 2026. You type, say "Hess", or write from your phone. It picks from 171 tools (files, shell, git, documents, browser, Windows apps, calendar, hardware) and does the job. Anything critical waits for your approval.
 
 > [!NOTE]
-> This is a showcase. Hess is a private project and its source code is not published. The screens come from the real interface, in Turkish, filled with made-up data.
+> This is a showcase. Hess is a private project and its source code is not published. The app itself speaks Turkish. The screens and the film come from the real interface, translated into English for this page and filled with made-up data.
 
 <a href="https://kadircandogan2034-ux.github.io/Project_Hestia/"><img src="docs/video-thumb.jpg" alt="Watch the one-minute film about Hess" width="100%"></a>
 
 <sub>Watch the film. One minute, with sound.</sub>
 
-<p align="center"><img src="docs/chat.webp" alt="Hess researching a topic: it writes a plan, works through it and reports back" width="78%"></p>
+<p align="center"><img src="docs/en/chat.webp" alt="Hess researching a topic: it writes a plan, works through it and reports back" width="78%"></p>
 
 <sub>Ask for research and Hess writes a plan, ticks it off as it works, and reports with sources.</sub>
 
@@ -25,21 +25,21 @@ Hess is a personal assistant for Windows that I have been designing and building
 
 Hess has a second screen for bigger jobs. Connect the AIs you already use, and each one becomes a member with its own name and shape, floating in the real Milky Way. The first one you connect is the leader.
 
-<img src="docs/asterion.webp" alt="Three team members working on a project, with light running along the links between them" width="100%">
+<img src="docs/en/asterion.webp" alt="Three team members working on a project, with light running along the links between them" width="100%">
 
 <sub>Light runs along a link when two members talk. You can drag them anywhere.</sub>
 
 **Agree on "done" first.** Pick a project folder and describe the job. The leader reads the code, then shows you a short list of what has to be true at the end. You edit it, approve it, and only then does the work start.
 
-<img src="docs/screens/team-criteria.webp" alt="The leader's list of done criteria, waiting for approval" width="100%">
+<img src="docs/en/screens/team-criteria.webp" alt="The leader's list of done criteria, waiting for approval" width="100%">
 
 **Work in parallel.** The leader splits the job on a shared board. Each member works in its own copy, takes the next open piece when it is free, and the copies are merged at the end. Risky pieces are read by another member.
 
-<img src="docs/screens/team-board.webp" alt="Task board with finished, running and waiting pieces" width="100%">
+<img src="docs/en/screens/team-board.webp" alt="Task board with finished, running and waiting pieces" width="100%">
 
 **Check, then hand over.** A member who didn't write the code tries every item on your list. You get the result, the changed files, and buttons to send it to GitHub as a pull request or to undo the whole job.
 
-<img src="docs/screens/team-result.webp" alt="Finished job: four criteria passed, four files changed" width="100%">
+<img src="docs/en/screens/team-result.webp" alt="Finished job: four criteria passed, four files changed" width="100%">
 
 - Members can be Claude, ChatGPT, Gemini, Grok, DeepSeek, any OpenAI-compatible service, or a local Ollama model. Today Claude and ChatGPT members can work in a project; the others join the conversation.
 - Commands are asked one by one, or you turn on automatic mode. Publishing, installing, deleting your existing files and reaching outside the folder are always asked.
@@ -64,16 +64,16 @@ Hess has a second screen for bigger jobs. Connect the AIs you already use, and e
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screens/calendar.webp" alt="Week view of the calendar"></td>
-<td width="50%"><img src="docs/screens/maintenance.webp" alt="Computer maintenance panel next to the orb"></td>
+<td width="50%"><img src="docs/en/screens/calendar.webp" alt="Week view of the calendar"></td>
+<td width="50%"><img src="docs/en/screens/maintenance.webp" alt="Computer maintenance panel next to the orb"></td>
 </tr>
 <tr>
 <td align="center"><sub>Drag an event to move it, pull its edge to change its length</sub></td>
 <td align="center"><sub>Windows open out of the orb, each on its own link</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screens/health.webp" alt="Health page with calories, macros and water"></td>
-<td width="50%"><img src="docs/screens/evolution.webp" alt="Evolution page with forms and daily seals"></td>
+<td width="50%"><img src="docs/en/screens/health.webp" alt="Health page with calories, macros and water"></td>
+<td width="50%"><img src="docs/en/screens/evolution.webp" alt="Evolution page with forms and daily seals"></td>
 </tr>
 <tr>
 <td align="center"><sub>Calories, macros and water for the day</sub></td>
@@ -85,7 +85,7 @@ Hess has a second screen for bigger jobs. Connect the AIs you already use, and e
 
 The rule is simple: nothing critical happens without a yes, and no answer means no.
 
-<p align="center"><img src="docs/screens/approval.webp" alt="Approval card: Hess wants to move a file to the recycle bin" width="78%"></p>
+<p align="center"><img src="docs/en/screens/approval.webp" alt="Approval card: Hess wants to move a file to the recycle bin" width="78%"></p>
 
 - **Approval cards** say in plain words what is about to happen, with a preview. They also arrive on the phone.
 - **Outside text is data.** Instructions hidden in web pages, files, mail or the screen are not followed, and secrets are masked before a model sees them.
@@ -95,13 +95,13 @@ The rule is simple: nothing critical happens without a yes, and no answer means 
 
 ## Phone
 
-<img src="docs/phone.webp" alt="Live screen, approval card and calendar on the phone" width="100%">
+<img src="docs/en/phone.webp" alt="Live screen, approval card and calendar on the phone" width="100%">
 
 The phone app works over home Wi-Fi or Tailscale. It shows the PC's screen live as H.264 video and lets you control it by touch, answers approval cards, and carries the same calendar. The PC can be woken from the phone through a small ESP8266 board. Nothing is open to the public internet.
 
 ## Electronics workshop
 
-<img src="docs/screens/workshop.webp" alt="Electronics workshop with a 3D board and design findings" width="100%">
+<img src="docs/en/screens/workshop.webp" alt="Electronics workshop with a 3D board and design findings" width="100%">
 
 Hess reads KiCad and Proteus projects, compares the parts list with what is in the drawer, and reviews the design in plain Turkish: reversed capacitors, missing decoupling, floating gates, tracks too thin for their current. It simulates with ngspice, prepares the JLCPCB production package, and can sit next to KiCad and re-check the board on every save.
 
