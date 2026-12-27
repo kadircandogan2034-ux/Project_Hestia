@@ -13,7 +13,7 @@ Hess, Haziran 2026'dan beri kendi günlük kullanımım için tasarlayıp geliş
 > [!NOTE]
 > Burası bir vitrin. Hess özel bir proje, kaynak kodu yayımlanmıyor. Görüntüler gerçek arayüzden, uydurma verilerle alındı.
 
-<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Hess'in bir dakikalık filmini izle" width="100%"></a>
+<a href="https://kadircandogan2034-ux.github.io/Project_Hestia/"><img src="docs/video-thumb.jpg" alt="Hess'in bir dakikalık filmini izle" width="100%"></a>
 
 <sub>Filmi izle. Bir dakika, sesli.</sub>
 

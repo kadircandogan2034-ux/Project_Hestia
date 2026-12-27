@@ -13,7 +13,7 @@ Hess is a personal assistant for Windows that I have been designing and building
 > [!NOTE]
 > This is a showcase. Hess is a private project and its source code is not published. The screens come from the real interface, in Turkish, filled with made-up data.
 
-<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Watch the one-minute film about Hess" width="100%"></a>
+<a href="https://kadircandogan2034-ux.github.io/Project_Hestia/"><img src="docs/video-thumb.jpg" alt="Watch the one-minute film about Hess" width="100%"></a>
 
 <sub>Watch the film. One minute, with sound.</sub>
 
